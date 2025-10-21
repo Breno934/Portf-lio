@@ -1,0 +1,107 @@
+/* ---------- ESTILO BASE ---------- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Cabeçalho */
+header.top {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.links a, button {
+  margin: 5px;
+  text-decoration: none;
+  color: white;
+  background-color: #0077ff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.links a:hover, button:hover {
+  background-color: #005ec7;
+}
+
+/* Cartões de projeto */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  flex: 1;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* ---------- MODO ESCURO ---------- */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark-mode a, 
+body.dark-mode button {
+  background-color: #444;
+  color: #fff;
+}
+
+body.dark-mode a:hover, 
+body.dark-mode button:hover {
+  background-color: #666;
+}
+
+
+/* Animação do ícone de carregamento */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Quando o botão está no modo "carregando" */
+#downloadBtn.loading {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+#downloadBtn.loading::before {
+  content: "🔄";
+  display: inline-block;
+  margin-right: 6px;
+  animation: spin 1s linear infinite;
+}
